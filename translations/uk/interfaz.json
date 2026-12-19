@@ -1,0 +1,49 @@
+{
+  "menu": {
+    "English. The game restarts in English...": "Українська. Гра перезапускається українською…",
+    "Elige el idioma / Choose your language.": "Виберіть мову.",
+    "English": "Українська",
+    "Automático, el de Windows / Automatic, Windows language (%s)": "Автоматично за мовою Windows (%s)",
+    "SoundBall Fútbol 5. Elige el idioma con las flechas y pulsa Enter. Choose your language with the arrows and press Enter. ": "SoundBall Футбол 5. Виберіть мову стрілками й натисніть Enter. ",
+    "SoundBall Guide.html": "SoundBall UK.html"
+  },
+  "idioma": {
+    "preliminary round": "попередній раунд",
+    "first round": "перший раунд",
+    "round of 32": "одна шістнадцята фіналу",
+    "round of 16": "одна восьма фіналу",
+    "quarter-finals": "чвертьфінал",
+    "semi-finals": "півфінал",
+    "final": "фінал",
+    "group stage": "груповий етап",
+    "knockout round": "плей-оф",
+    ", first leg": ", перший матч",
+    ", second leg": ", матч-відповідь",
+    "group stage, matchday ": "груповий етап, тур ",
+    " by %s": " від %s",
+    "top": "верхній",
+    "bottom": "нижній"
+  },
+  "sonidos": {
+    "American (Winward)": "Микита",
+    "British (Nathaniel)": "Тетяна",
+    "British (Ian)": "Лада"
+  },
+  "galeria": {
+    "American commentator, Winward: goal": "Коментатор Микита. Гол",
+    "British commentator, Nathaniel: goal": "Коментаторка Тетяна. Гол",
+    "Co-commentator, Ian: after conceding a goal": "Аналітикиня Лада після пропущеного гола"
+  },
+  "oficina/oficina_base": {
+    "%s: clubs from its cities, in %s": "%s. Місцеві клуби, валюта %s",
+    ", with the %s commentator": ", коментатор %s"
+  },
+  "oficina/oficina_competiciones": {
+    "Subirlo al primer equipo": "Перевести в основну команду",
+    "Selección de ": "Збірна "
+  },
+  "menu_ajustes": {
+    "Idioma / Language: ": "Мова / Idioma / Language: ",
+    "English": "Українська"
+  }
+}
